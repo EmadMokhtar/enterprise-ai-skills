@@ -48,14 +48,14 @@ Add this repo as a plugin marketplace (a catalog that your tool can add by repo 
 
 | Tool | Command or steps |
 |---|---|
-| **Claude Code** | `/plugin marketplace add sruthir28/enterprise-ai-skills`, then `/plugin install enterprise-ai-skills@enterprise-ai-skills`. In one step, on Claude Code 2.1.275 or later: `/plugin install enterprise-ai-skills --marketplace sruthir28/enterprise-ai-skills` |
-| **claude.ai, Claude Desktop** | Customize → Plugins → Add → Add marketplace → `sruthir28/enterprise-ai-skills` |
-| **Codex** | `codex plugin marketplace add sruthir28/enterprise-ai-skills`, then type `/plugins` inside `codex` |
+| **Claude Code** | `/plugin marketplace add EmadMokhtar/enterprise-ai-skills`, then `/plugin install enterprise-ai-skills@enterprise-ai-skills`. In one step, on Claude Code 2.1.275 or later: `/plugin install enterprise-ai-skills --marketplace EmadMokhtar/enterprise-ai-skills` |
+| **claude.ai, Claude Desktop** | Customize → Plugins → Add → Add marketplace → `EmadMokhtar/enterprise-ai-skills` |
+| **Codex** | `codex plugin marketplace add EmadMokhtar/enterprise-ai-skills`, then type `/plugins` inside `codex` |
 | **ChatGPT desktop app** | Add this repo's marketplace file as a local marketplace. This needs a local copy of the repo and works in the desktop app only. |
-| **GitHub Copilot** | `copilot plugin install sruthir28/enterprise-ai-skills` |
-| **Cursor** | Customize → From GitHub Repository → `sruthir28/enterprise-ai-skills` |
-| **Gemini CLI** | `gemini extensions install https://github.com/sruthir28/enterprise-ai-skills` |
-| **OpenCode and about 70 other agents** | `npx skills add sruthir28/enterprise-ai-skills -a opencode` (replace `opencode` with your agent) |
+| **GitHub Copilot** | `copilot plugin install EmadMokhtar/enterprise-ai-skills` |
+| **Cursor** | Customize → From GitHub Repository → `EmadMokhtar/enterprise-ai-skills` |
+| **Gemini CLI** | `gemini extensions install https://github.com/EmadMokhtar/enterprise-ai-skills` |
+| **OpenCode and about 70 other agents** | `npx skills add EmadMokhtar/enterprise-ai-skills -a opencode` (replace `opencode` with your agent) |
 | **Any other LLM** | Copy the contents of a `skills/<name>/SKILL.md` file into your conversation as context. |
 
 **Tested:** Claude Code (`claude plugin validate`, then a clean install whose copy holds all 16 skills) and the `skills` CLI (it lists all 16 skills). The other rows follow each tool's own documentation and are not tested yet.

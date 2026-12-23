@@ -5,7 +5,7 @@
       "name": "enterprise-ai-skills",
       "source": {
         "source": "url",
-        "url": "https://github.com/sruthir28/enterprise-ai-skills.git"
+        "url": "https://github.com/EmadMokhtar/enterprise-ai-skills.git"
       },
       "policy": {
         "installation": "AVAILABLE",
